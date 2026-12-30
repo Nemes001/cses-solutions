@@ -1,0 +1,16 @@
+# compiled output
+*.exe
+*.out
+*.o
+*.class
+__pycache__/
+*.pyc
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# secrets - never commit these
+.env
+*.cookie
+leetcode_export.json
